@@ -60,32 +60,36 @@ I'm M Manoj Kumar, an Electronics and Communications Engineer by training and an
 
 ## 🌟 Featured Projects
 
-### [WorksheetKart](https://github.com/mallelamanojkumar90)
+### [WorksheetKart](https://worksheetkart.vercel.app/)
 
 **Worksheet generator web app for tuition centres**
 
 - Built with Next.js, TypeScript, Supabase, and Razorpay test-mode payment checkout.
 - Includes user sign-up and live deployment on Vercel.
+- **Live Demo:** [worksheetkart.vercel.app](https://worksheetkart.vercel.app/)
 
-### [ExamAI](https://github.com/mallelamanojkumar90)
+### [ExamAI](https://exam-app-six-navy.vercel.app/)
 
 **AI-powered IIT-JEE prep platform**
 
 - Implemented RAG (Pinecone + OpenAI/Gemini) with a FastAPI backend and OCR ingestion.
 - Built Razorpay subscriptions and a React-based analytics dashboard.
+- **Live Demo:** [exam-app-six-navy.vercel.app](https://exam-app-six-navy.vercel.app/)
 
-### [ProfileMaster](https://github.com/mallelamanojkumar90)
+### [ProfileMaster](https://www.profilemaster.in/)
 
 **AI-driven career optimization platform**
 
 - Automated resume analysis and multi-format document processing (PDF/DOCX) using OpenAI.
 - Integrated Firebase and a Razorpay-powered tiered subscription engine.
+- **Live Demo:** [profilemaster.in](https://www.profilemaster.in/)
 
-### [ArticleGen](https://github.com/mallelamanojkumar90/articelgen)
+### [ArticleGen](https://articelgen.vercel.app/)
 
 **Multi-agent AI article generation pipeline**
 
 - Orchestrates Researcher, Creator, Reviewer, and Publisher agents with CrewAI for automated research, writing, review, and Markdown publication.
+- **Live Demo:** [articelgen.vercel.app](https://articelgen.vercel.app/) | **Source:** [GitHub](https://github.com/mallelamanojkumar90/articelgen)
 
 ---
 

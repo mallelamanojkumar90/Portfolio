@@ -319,6 +319,8 @@ h4 {
     border: 1px solid var(--card-border);
     border-radius: 20px;
     overflow: hidden;
+    display: flex;
+    flex-direction: column;
     transition: var(--transition);
     position: relative;
     will-change: transform;
@@ -386,6 +388,9 @@ h4 {
 
 .card-content {
     padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .card-tags {
@@ -411,6 +416,38 @@ h4 {
     color: var(--text-muted);
     font-size: 0.95rem;
     margin-bottom: 1.5rem;
+}
+
+.card-links {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: auto;
+}
+
+.card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    color: var(--secondary);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.card-link svg {
+    width: 15px;
+    height: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card-link:hover {
+    color: var(--accent);
+}
+
+.card-link:hover svg {
+    transform: translate(2px, -2px);
 }
 
 
