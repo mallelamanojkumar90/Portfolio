@@ -60,32 +60,32 @@ I'm M Manoj Kumar, an Electronics and Communications Engineer by training and an
 
 ## 🌟 Featured Projects
 
+### [WorksheetKart](https://github.com/mallelamanojkumar90)
+
+**Worksheet generator web app for tuition centres**
+
+- Built with Next.js, TypeScript, Supabase, and Razorpay test-mode payment checkout.
+- Includes user sign-up and live deployment on Vercel.
+
 ### [ExamAI](https://github.com/mallelamanojkumar90)
 
 **AI-powered IIT-JEE prep platform**
 
-- Implemented RAG with Pinecone and Gemini for precise academic support.
-- Built a responsive frontend for interactive learning.
+- Implemented RAG (Pinecone + OpenAI/Gemini) with a FastAPI backend and OCR ingestion.
+- Built Razorpay subscriptions and a React-based analytics dashboard.
 
 ### [ProfileMaster](https://github.com/mallelamanojkumar90)
 
 **AI-driven career optimization platform**
 
-- Automated resume analysis and optimization using OpenAI.
-- Integrated secure payment gateways and Firebase authentication.
-
-### [DevPostAI](https://github.com/mallelamanojkumar90/DevPostAI)
-
-**Technical Content Generation**
-
-- Analyzes GitHub repositories in real-time to generate professional social media updates.
-- Uses GitHub API and React 19 for a modern developer experience.
+- Automated resume analysis and multi-format document processing (PDF/DOCX) using OpenAI.
+- Integrated Firebase and a Razorpay-powered tiered subscription engine.
 
 ### [ArticleGen](https://github.com/mallelamanojkumar90/articelgen)
 
-**Agentic AI Research Pipeline**
+**Multi-agent AI article generation pipeline**
 
-- Utilizes Multi-agent systems (CrewAI) for autonomous research and high-quality content drafting.
+- Orchestrates Researcher, Creator, Reviewer, and Publisher agents with CrewAI for automated research, writing, review, and Markdown publication.
 
 ---
 
